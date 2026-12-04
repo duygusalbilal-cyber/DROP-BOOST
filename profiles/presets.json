@@ -1,0 +1,10 @@
+{
+ "schema": 1,
+ "presets": [
+  {"id":"competitive","name":"ULTRA COMPETITIVE","desc":"Rekabetçi maç, düşük görsel yük","fps":"max-stable","quality":"Smooth","style":"Colorful","aa":false,"shadow":false,"autoAdjust":false,"brightness":"%50-60","priority":"fps"},
+  {"id":"maxfps","name":"MAX FPS","desc":"Oyunun izin verdiği en yüksek FPS","fps":"max","quality":"Smooth","style":"Classic","aa":false,"shadow":false,"autoAdjust":false,"brightness":"%50","priority":"fps"},
+  {"id":"balanced","name":"BALANCED","desc":"Grafik ve FPS dengesi","fps":"balanced","quality":"Balanced","style":"Realistic","aa":true,"shadow":true,"autoAdjust":false,"brightness":"%55","priority":"balanced"},
+  {"id":"lowheat","name":"LOW HEAT","desc":"Uzun seans, düşük termal yük","fps":"cool","quality":"Smooth","style":"Classic","aa":false,"shadow":false,"autoAdjust":false,"brightness":"%40","priority":"thermal"},
+  {"id":"streamer","name":"STREAMER MODE","desc":"Oyun + canlı yayın birlikte","fps":"stream","quality":"Balanced","style":"Colorful","aa":false,"shadow":true,"autoAdjust":false,"brightness":"%50","priority":"balanced"}
+ ]
+}

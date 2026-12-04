@@ -1,0 +1,1667 @@
+{
+ "schema": 1,
+ "updated": "2026-12-05",
+ "note": "pubg alanları oyunun Kare Hızı menüsünde görülen en yüksek seçenektir (topluluk verisi). Sürüm güncellemeleri ve cihaz sunucu listeleri değiştikçe farklı olabilir; kullanıcı kendi doğruladığı değeri FPS Engine ekranından girebilir. Yeni cihaz eklemek için aynı alanlarla bu diziye yeni bir nesne ekleyin.",
+ "devices": [
+  {
+   "id": "apple-iphone-se-2-3-nesil",
+   "brand": "Apple",
+   "model": "iPhone SE (2./3. nesil)",
+   "soc": "A13/A15 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 3,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 375,
+    "h": 667,
+    "dpr": 2
+   }
+  },
+  {
+   "id": "apple-iphone-xr",
+   "brand": "Apple",
+   "model": "iPhone XR",
+   "soc": "A12 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 3,
+   "hz": 60,
+   "tier": 2,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 414,
+    "h": 896,
+    "dpr": 2
+   }
+  },
+  {
+   "id": "apple-iphone-11",
+   "brand": "Apple",
+   "model": "iPhone 11",
+   "soc": "A13 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 4,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 414,
+    "h": 896,
+    "dpr": 2
+   }
+  },
+  {
+   "id": "apple-iphone-11-pro",
+   "brand": "Apple",
+   "model": "iPhone 11 Pro",
+   "soc": "A13 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 4,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 375,
+    "h": 812,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-11-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 11 Pro Max",
+   "soc": "A13 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 4,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 414,
+    "h": 896,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-12-12-pro",
+   "brand": "Apple",
+   "model": "iPhone 12 / 12 Pro",
+   "soc": "A14 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 390,
+    "h": 844,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-12-mini-13-mini",
+   "brand": "Apple",
+   "model": "iPhone 12 mini / 13 mini",
+   "soc": "A14/A15 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 4,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 375,
+    "h": 812,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-12-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 12 Pro Max",
+   "soc": "A14 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 428,
+    "h": 926,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-13",
+   "brand": "Apple",
+   "model": "iPhone 13",
+   "soc": "A15 Bionic",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 4,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 390,
+    "h": 844,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-13-pro",
+   "brand": "Apple",
+   "model": "iPhone 13 Pro",
+   "soc": "A15 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 390,
+    "h": 844,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-13-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 13 Pro Max",
+   "soc": "A15 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 428,
+    "h": 926,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-14",
+   "brand": "Apple",
+   "model": "iPhone 14",
+   "soc": "A15 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 390,
+    "h": 844,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-14-plus",
+   "brand": "Apple",
+   "model": "iPhone 14 Plus",
+   "soc": "A15 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 428,
+    "h": 926,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-14-pro",
+   "brand": "Apple",
+   "model": "iPhone 14 Pro",
+   "soc": "A16 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 393,
+    "h": 852,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-14-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 14 Pro Max",
+   "soc": "A16 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 430,
+    "h": 932,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-15",
+   "brand": "Apple",
+   "model": "iPhone 15",
+   "soc": "A16 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 393,
+    "h": 852,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-15-plus",
+   "brand": "Apple",
+   "model": "iPhone 15 Plus",
+   "soc": "A16 Bionic",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 6,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 430,
+    "h": 932,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-15-pro",
+   "brand": "Apple",
+   "model": "iPhone 15 Pro",
+   "soc": "A17 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 393,
+    "h": 852,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-15-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 15 Pro Max",
+   "soc": "A17 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 430,
+    "h": 932,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-16",
+   "brand": "Apple",
+   "model": "iPhone 16",
+   "soc": "A18",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 8,
+   "hz": 60,
+   "tier": 5,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 393,
+    "h": 852,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-16-plus",
+   "brand": "Apple",
+   "model": "iPhone 16 Plus",
+   "soc": "A18",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 8,
+   "hz": 60,
+   "tier": 5,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 430,
+    "h": 932,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-16e",
+   "brand": "Apple",
+   "model": "iPhone 16e",
+   "soc": "A18",
+   "gpu": "Apple GPU (4 çekirdek)",
+   "ram": 8,
+   "hz": 60,
+   "tier": 4,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 390,
+    "h": 844,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-16-pro",
+   "brand": "Apple",
+   "model": "iPhone 16 Pro",
+   "soc": "A18 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 402,
+    "h": 874,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-16-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 16 Pro Max",
+   "soc": "A18 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 440,
+    "h": 956,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-17",
+   "brand": "Apple",
+   "model": "iPhone 17",
+   "soc": "A19",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 402,
+    "h": 874,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-air",
+   "brand": "Apple",
+   "model": "iPhone Air",
+   "soc": "A19 Pro",
+   "gpu": "Apple GPU (5 çekirdek)",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 420,
+    "h": 912,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-17-pro",
+   "brand": "Apple",
+   "model": "iPhone 17 Pro",
+   "soc": "A19 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 402,
+    "h": 874,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "apple-iphone-17-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 17 Pro Max",
+   "soc": "A19 Pro",
+   "gpu": "Apple GPU (6 çekirdek)",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false,
+   "screen": {
+    "w": 440,
+    "h": 956,
+    "dpr": 3
+   }
+  },
+  {
+   "id": "samsung-galaxy-s25-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S25 Ultra",
+   "soc": "Snapdragon 8 Elite for Galaxy",
+   "gpu": "Adreno 830",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s24-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S24 Ultra",
+   "soc": "Snapdragon 8 Gen 3 for Galaxy",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s24-s24",
+   "brand": "Samsung",
+   "model": "Galaxy S24 / S24+",
+   "soc": "Exynos 2400 / SD 8 Gen 3",
+   "gpu": "Xclipse 940 / Adreno 750",
+   "ram": 8,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s23-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S23 Ultra",
+   "soc": "Snapdragon 8 Gen 2 for Galaxy",
+   "gpu": "Adreno 740",
+   "ram": 12,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s23-fe",
+   "brand": "Samsung",
+   "model": "Galaxy S23 FE",
+   "soc": "Exynos 2200 / SD 8 Gen 1",
+   "gpu": "Xclipse 920 / Adreno 730",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-a55",
+   "brand": "Samsung",
+   "model": "Galaxy A55",
+   "soc": "Exynos 1480",
+   "gpu": "Xclipse 530",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-a54",
+   "brand": "Samsung",
+   "model": "Galaxy A54",
+   "soc": "Exynos 1380",
+   "gpu": "Mali-G68 MP5",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-a35",
+   "brand": "Samsung",
+   "model": "Galaxy A35",
+   "soc": "Exynos 1380",
+   "gpu": "Mali-G68 MP5",
+   "ram": 6,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-a25",
+   "brand": "Samsung",
+   "model": "Galaxy A25",
+   "soc": "Exynos 1280",
+   "gpu": "Mali-G68 MP4",
+   "ram": 6,
+   "hz": 120,
+   "tier": 2,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-a15",
+   "brand": "Samsung",
+   "model": "Galaxy A15",
+   "soc": "Helio G99",
+   "gpu": "Mali-G57 MC2",
+   "ram": 4,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "xiaomi-xiaomi-15",
+   "brand": "Xiaomi",
+   "model": "Xiaomi 15",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "xiaomi-xiaomi-14",
+   "brand": "Xiaomi",
+   "model": "Xiaomi 14",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "xiaomi-xiaomi-14t-pro",
+   "brand": "Xiaomi",
+   "model": "Xiaomi 14T Pro",
+   "soc": "Dimensity 9300+",
+   "gpu": "Immortalis-G720",
+   "ram": 12,
+   "hz": 144,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "xiaomi-xiaomi-13t",
+   "brand": "Xiaomi",
+   "model": "Xiaomi 13T",
+   "soc": "Dimensity 8200 Ultra",
+   "gpu": "Mali-G610 MC6",
+   "ram": 8,
+   "hz": 144,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "redmi-redmi-note-14-pro-5g",
+   "brand": "Redmi",
+   "model": "Redmi Note 14 Pro+ 5G",
+   "soc": "Snapdragon 7s Gen 3",
+   "gpu": "Adreno 710",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "redmi-redmi-note-13-pro",
+   "brand": "Redmi",
+   "model": "Redmi Note 13 Pro",
+   "soc": "Snapdragon 7s Gen 2 / Helio G99 Ultra",
+   "gpu": "Adreno 710 / Mali-G57",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "redmi-redmi-note-13",
+   "brand": "Redmi",
+   "model": "Redmi Note 13",
+   "soc": "Snapdragon 685",
+   "gpu": "Adreno 610",
+   "ram": 6,
+   "hz": 120,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "redmi-redmi-note-12",
+   "brand": "Redmi",
+   "model": "Redmi Note 12",
+   "soc": "Snapdragon 685",
+   "gpu": "Adreno 610",
+   "ram": 4,
+   "hz": 120,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "redmi-redmi-13c",
+   "brand": "Redmi",
+   "model": "Redmi 13C",
+   "soc": "Helio G85",
+   "gpu": "Mali-G52 MC2",
+   "ram": 4,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 30,
+    "kr": 30,
+    "bgmi": 30,
+    "vn": 30,
+    "tw": 30
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-f7-pro",
+   "brand": "POCO",
+   "model": "POCO F7 Pro",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-f6",
+   "brand": "POCO",
+   "model": "POCO F6",
+   "soc": "Snapdragon 8s Gen 3",
+   "gpu": "Adreno 735",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-f5",
+   "brand": "POCO",
+   "model": "POCO F5",
+   "soc": "Snapdragon 7+ Gen 2",
+   "gpu": "Adreno 725",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-x6-pro",
+   "brand": "POCO",
+   "model": "POCO X6 Pro",
+   "soc": "Dimensity 8300 Ultra",
+   "gpu": "Mali-G615 MC6",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-x6",
+   "brand": "POCO",
+   "model": "POCO X6",
+   "soc": "Snapdragon 7s Gen 2",
+   "gpu": "Adreno 710",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "poco-poco-m6-pro",
+   "brand": "POCO",
+   "model": "POCO M6 Pro",
+   "soc": "Helio G99 Ultra",
+   "gpu": "Mali-G57 MC2",
+   "ram": 8,
+   "hz": 120,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oneplus-oneplus-13",
+   "brand": "OnePlus",
+   "model": "OnePlus 13",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oneplus-oneplus-12",
+   "brand": "OnePlus",
+   "model": "OnePlus 12",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oneplus-oneplus-11",
+   "brand": "OnePlus",
+   "model": "OnePlus 11",
+   "soc": "Snapdragon 8 Gen 2",
+   "gpu": "Adreno 740",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oneplus-oneplus-nord-4",
+   "brand": "OnePlus",
+   "model": "OnePlus Nord 4",
+   "soc": "Snapdragon 7+ Gen 3",
+   "gpu": "Adreno 732",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oneplus-oneplus-nord-ce4",
+   "brand": "OnePlus",
+   "model": "OnePlus Nord CE4",
+   "soc": "Snapdragon 7 Gen 3",
+   "gpu": "Adreno 720",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oppo-oppo-find-x8-pro",
+   "brand": "OPPO",
+   "model": "OPPO Find X8 Pro",
+   "soc": "Dimensity 9400",
+   "gpu": "Immortalis-G925",
+   "ram": 16,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oppo-oppo-reno-12-pro",
+   "brand": "OPPO",
+   "model": "OPPO Reno 12 Pro",
+   "soc": "Dimensity 7300",
+   "gpu": "Mali-G615 MC2",
+   "ram": 12,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "oppo-oppo-a79",
+   "brand": "OPPO",
+   "model": "OPPO A79",
+   "soc": "Dimensity 6020",
+   "gpu": "Mali-G57 MC2",
+   "ram": 8,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "vivo-vivo-x200-pro",
+   "brand": "Vivo",
+   "model": "vivo X200 Pro",
+   "soc": "Dimensity 9400",
+   "gpu": "Immortalis-G925",
+   "ram": 16,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "vivo-vivo-x100-pro",
+   "brand": "Vivo",
+   "model": "vivo X100 Pro",
+   "soc": "Dimensity 9300",
+   "gpu": "Immortalis-G720",
+   "ram": 16,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "vivo-vivo-v30",
+   "brand": "Vivo",
+   "model": "vivo V30",
+   "soc": "Snapdragon 7 Gen 3",
+   "gpu": "Adreno 720",
+   "ram": 12,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "vivo-vivo-y36",
+   "brand": "Vivo",
+   "model": "vivo Y36",
+   "soc": "Snapdragon 680",
+   "gpu": "Adreno 610",
+   "ram": 8,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "realme-realme-gt-7-pro",
+   "brand": "Realme",
+   "model": "realme GT 7 Pro",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "realme-realme-gt-6",
+   "brand": "Realme",
+   "model": "realme GT 6",
+   "soc": "Snapdragon 8s Gen 3",
+   "gpu": "Adreno 735",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "realme-realme-12-pro",
+   "brand": "Realme",
+   "model": "realme 12 Pro+",
+   "soc": "Snapdragon 7s Gen 2",
+   "gpu": "Adreno 710",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "realme-realme-c67",
+   "brand": "Realme",
+   "model": "realme C67",
+   "soc": "Snapdragon 685",
+   "gpu": "Adreno 610",
+   "ram": 6,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-asus-rog-phone-9",
+   "brand": "Diğer",
+   "model": "ASUS ROG Phone 9",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "ram": 16,
+   "hz": 185,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-asus-rog-phone-8",
+   "brand": "Diğer",
+   "model": "ASUS ROG Phone 8",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 165,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-redmagic-10-pro",
+   "brand": "Diğer",
+   "model": "RedMagic 10 Pro",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "ram": 12,
+   "hz": 144,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-google-pixel-9-pro",
+   "brand": "Diğer",
+   "model": "Google Pixel 9 Pro",
+   "soc": "Tensor G4",
+   "gpu": "Mali-G715 MC7",
+   "ram": 16,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-google-pixel-8",
+   "brand": "Diğer",
+   "model": "Google Pixel 8",
+   "soc": "Tensor G3",
+   "gpu": "Mali-G715 MC7",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-nothing-phone-2a",
+   "brand": "Diğer",
+   "model": "Nothing Phone (2a)",
+   "soc": "Dimensity 7200 Pro",
+   "gpu": "Mali-G610 MC4",
+   "ram": 8,
+   "hz": 120,
+   "tier": 3,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-honor-magic-6-pro",
+   "brand": "Diğer",
+   "model": "Honor Magic 6 Pro",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-tecno-infinix-helio-g99",
+   "brand": "Diğer",
+   "model": "Tecno / Infinix (Helio G99)",
+   "soc": "Helio G99",
+   "gpu": "Mali-G57 MC2",
+   "ram": 8,
+   "hz": 90,
+   "tier": 1,
+   "pubg": {
+    "global": 40,
+    "kr": 40,
+    "bgmi": 40,
+    "vn": 40,
+    "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-genel-android-giriş-seviyesi",
+   "brand": "Diğer",
+   "model": "Genel Android — Giriş seviyesi",
+   "soc": "Helio G8x / SD 6xx",
+   "gpu": "Mali-G52 / Adreno 6xx",
+   "ram": 4,
+   "hz": 60,
+   "tier": 1,
+   "pubg": {
+    "global": 30,
+    "kr": 30,
+    "bgmi": 30,
+    "vn": 30,
+    "tw": 30
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-genel-android-orta-seviye",
+   "brand": "Diğer",
+   "model": "Genel Android — Orta seviye",
+   "soc": "SD 7xx / Dimensity 7xxx",
+   "gpu": "Adreno 6xx-7xx",
+   "ram": 6,
+   "hz": 90,
+   "tier": 2,
+   "pubg": {
+    "global": 60,
+    "kr": 60,
+    "bgmi": 60,
+    "vn": 60,
+    "tw": 60
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-genel-android-üst-seviye",
+   "brand": "Diğer",
+   "model": "Genel Android — Üst seviye",
+   "soc": "SD 8 Gen 1-2 / Dimensity 9xxx",
+   "gpu": "Adreno 730+",
+   "ram": 8,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  }
+ ]
+}

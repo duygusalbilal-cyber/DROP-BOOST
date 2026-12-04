@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "updated": "2026-12-05",
+ "staleAfterDays": 120,
+ "versions": [
+  {"id":"global","name":"Global","publisher":"Tencent / Level Infinite","maxFps":120,
+   "ios":{"appStore":"https://apps.apple.com/app/id1330123889","verified":true},
+   "android":{"package":"com.tencent.ig"}},
+  {"id":"kr","name":"KR (배틀그라운드)","publisher":"KRAFTON","maxFps":120,
+   "ios":{"appStore":"https://apps.apple.com/kr/app/id1366526331","verified":true},
+   "android":{"package":"com.pubg.krmobile"}},
+  {"id":"bgmi","name":"BGMI (Hindistan)","publisher":"KRAFTON","maxFps":120,
+   "ios":{"appStore":null,"search":"BGMI Battlegrounds Mobile India","verified":false},
+   "android":{"package":"com.pubg.imobile"}},
+  {"id":"vn","name":"VN (VNG)","publisher":"VNG","maxFps":120,
+   "ios":{"appStore":null,"search":"PUBG Mobile VN","verified":false},
+   "android":{"package":"com.vng.pubgmobile"}},
+  {"id":"tw","name":"TW","publisher":"Rekoo","maxFps":120,
+   "ios":{"appStore":null,"search":"PUBG Mobile 絕地求生M","verified":false},
+   "android":{"package":"com.rekoo.pubgm"}}
+ ],
+ "note": "iOS: PUBG Mobile için resmî olarak belgelenmiş bir URL şeması bulunamadı. Bu nedenle uygulama iPhone'da App Store sayfasını açar; oyun yüklüyse orada 'AÇ' düğmesi görünür. Android'de Chrome intent bağlantısı paket adıyla denenir, başarısız olursa Google Play açılır."
+}

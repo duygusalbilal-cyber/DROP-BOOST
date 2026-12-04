@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>DROP BOOST — PUBG Mobile GFX & Game Optimizer</title>
+<meta name="description" content="PUBG Mobile oyuncuları için cihaz analizi, FPS motoru, GFX profil rehberi, bağlantı testi ve termal öneriler.">
+<meta name="theme-color" content="#050807">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DROP BOOST">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HAREKETLİ AÇILIŞ ============ -->
+<div id="splash" aria-label="DROP BOOST açılıyor">
+  <div class="sp-grid"></div>
+  <div class="sp-smoke s1"></div><div class="sp-smoke s2"></div>
+  <svg class="sp-plane" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 20 L40 17 L62 2 L70 2 L58 17 L96 16 L108 6 L114 6 L108 19 L118 20 L108 21 L114 34 L108 34 L96 24 L58 23 L70 38 L62 38 L40 23 L2 20Z" fill="#0c120f" stroke="#39ff88" stroke-width="1"/></svg>
+  <svg class="sp-chute" viewBox="0 0 60 90" aria-hidden="true"><path d="M4 30 Q30 -10 56 30 Q48 24 41 30 Q30 22 19 30 Q12 24 4 30Z" fill="#101814" stroke="#39ff88" stroke-width="1.5"/><path d="M6 30 L28 70 M19 30 L29 70 M41 30 L31 70 M54 30 L32 70" stroke="#39ff88" stroke-width=".8"/><circle cx="30" cy="73" r="4" fill="#39ff88"/><rect x="27" y="77" width="6" height="11" rx="2" fill="#39ff88"/></svg>
+  <div class="sp-center">
+    <div class="sp-ring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" class="sp-track"/><circle cx="100" cy="100" r="92" class="sp-arc"/></svg></div>
+    <img class="sp-logo" src="assets/logo.jpg" alt="DROP BOOST logosu">
+  </div>
+  <h1 class="sp-title"><span>DROP</span> <b>BOOST</b></h1>
+  <p class="sp-sub">PUBG MOBILE · GFX & GAME OPTIMIZER</p>
+  <div class="sp-bar"><i id="spBar"></i></div>
+  <p class="sp-status" id="spStatus">Başlatılıyor…</p>
+  <button class="sp-skip" id="spSkip">Geç ›</button>
+</div>
+
+<!-- ============ UYGULAMA ============ -->
+<div id="app" hidden>
+  <header class="topbar">
+    <img src="icons/icon.png" alt="" class="tb-logo">
+    <div class="tb-name"><b>DROP</b> BOOST</div>
+    <button class="chip" id="tbVersion" title="PUBG sürümü">GLOBAL</button>
+  </header>
+
+  <main id="views">
+
+    <!-- DASHBOARD -->
+    <section class="view active" data-view="dashboard">
+      <div class="hero card glow">
+        <div class="hero-top">
+          <div>
+            <p class="eyebrow">CİHAZIN</p>
+            <h2 id="dashDevice" class="hero-device">Cihaz seçilmedi</h2>
+            <p id="dashDeviceSub" class="muted small">Device Center'dan modelini seç</p>
+          </div>
+          <div class="fps-badge"><b id="dashFps">--</b><span>FPS</span></div>
+        </div>
+        <div class="hero-profile">
+          <span class="muted small">AKTİF PROFİL</span>
+          <strong id="dashProfile">—</strong>
+          <span class="chip ghost" id="dashGfx">—</span>
+        </div>
+      </div>
+
+      <button class="btn-mega" id="btnSmart"><span class="pulse"></span>AKILLI OPTİMİZASYON BAŞLAT</button>
+      <div class="row2">
+        <button class="btn-primary" id="btnApply">AYARLARI UYGULA</button>
+        <button class="btn-outline" id="btnLaunch">PUBG MOBILE'I AÇ</button>
+      </div>
+
+      <h3 class="sec-title">Hazır Profiller</h3>
+      <div class="presets" id="presetList"></div>
+
+      <div class="grid3">
+        <div class="stat card"><span class="muted small">Ekran</span><b id="statHz">--</b><span class="tiny muted">ölçülen Hz</span></div>
+        <div class="stat card"><span class="muted small">Gecikme</span><b id="statPing">--</b><span class="tiny muted">son HTTP testi</span></div>
+        <div class="stat card"><span class="muted small">Pil</span><b id="statBat">--</b><span class="tiny muted" id="statBatSub">API</span></div>
+      </div>
+
+      <div class="card note">
+        <b>Şeffaflık notu</b>
+        <p class="small muted">DROP BOOST bir web uygulamasıdır. PUBG Mobile'ın dosyalarına erişemez, oyun ayarlarını kendiliğinden değiştiremez ve FPS kilidi açamaz. Senin cihazına uygun ayarları hesaplar, kaydeder ve oyunda adım adım nasıl uygulayacağını gösterir.</p>
+      </div>
+    </section>
+
+    <!-- GFX TOOL -->
+    <section class="view" data-view="gfx">
+      <h2 class="view-title">GFX Tool</h2>
+      <p class="muted small">Kendi profilini oluştur. Cihazına ve PUBG sürümüne uymayan seçenekler kapalı görünür ve nedeni yazılır.</p>
+      <div class="card">
+        <label class="lbl">Profil adı</label>
+        <input id="gfxName" class="inp" maxlength="28" placeholder="Örn. Turnuva">
+        <label class="lbl">Grafik kalitesi</label>
+        <div class="seg" id="gfxQuality"></div>
+        <label class="lbl">Kare hızı (FPS)</label>
+        <div class="seg wrap" id="gfxFps"></div>
+        <div id="gfxOpts"></div>
+        <div id="gfxWarn" class="warnbox" hidden></div>
+        <div class="row2">
+          <button class="btn-primary" id="gfxSave">Profili Kaydet</button>
+          <button class="btn-outline" id="gfxApply">Uygula Rehberi</button>
+        </div>
+      </div>
+      <h3 class="sec-title">Kayıtlı Profillerim</h3>
+      <div id="gfxSaved" class="list"></div>
+    </section>
+
+    <!-- FPS ENGINE -->
+    <section class="view" data-view="fps">
+      <h2 class="view-title">FPS Engine</h2>
+      <div class="card glow">
+        <div class="fps3">
+          <div><span class="muted tiny">TEORİK MAKS.</span><b id="fpsTheo">--</b><span class="tiny muted">ekran sınırı</span></div>
+          <div><span class="muted tiny">OYUN DESTEĞİ</span><b id="fpsGame">--</b><span class="tiny muted">PUBG menüsü</span></div>
+          <div class="best"><span class="tiny">ÖNERİLEN STABİL</span><b id="fpsStable">--</b><span class="tiny">uzun maç</span></div>
+        </div>
+        <p id="fpsReason" class="small muted"></p>
+      </div>
+      <h3 class="sec-title">FPS Hedefleri</h3>
+      <div id="fpsTargets" class="list"></div>
+      <div class="card">
+        <b>Ekran yenileme hızını ölç</b>
+        <p class="small muted">Tarayıcının çizim döngüsü 2 saniye sayılır. iPhone'da Safari çoğu durumda 60 Hz ile sınırlıdır; ProMotion ekranlarda bu değer cihazın gerçek 120 Hz'ini göstermeyebilir.</p>
+        <button class="btn-outline" id="btnMeasureHz">Ölçümü Başlat</button>
+        <p id="hzResult" class="small"></p>
+      </div>
+      <div class="card">
+        <b>Oyunda gördüğün maksimum FPS</b>
+        <p class="small muted">PUBG'de Ayarlar › Grafik › Kare Hızı menüsündeki en yüksek seçenek veritabanımızdan farklıysa buraya gir. Bundan sonra hesaplar senin doğruladığın değere göre yapılır.</p>
+        <div class="seg wrap" id="fpsOverride"></div>
+      </div>
+    </section>
+
+    <!-- PING -->
+    <section class="view" data-view="ping">
+      <h2 class="view-title">Ping Optimizer</h2>
+      <div class="card glow">
+        <div class="gauge-wrap"><canvas id="pingGauge" width="260" height="150"></canvas><div class="gauge-val"><b id="pingNow">--</b><span>ms</span></div></div>
+        <div class="grid3 tight">
+          <div><span class="tiny muted">Jitter</span><b id="pJit">--</b></div>
+          <div><span class="tiny muted">Kayıp</span><b id="pLoss">--</b></div>
+          <div><span class="tiny muted">Kararlılık</span><b id="pStab">--</b></div>
+          <div><span class="tiny muted">İndirme</span><b id="pDown">--</b></div>
+          <div><span class="tiny muted">Yükleme</span><b id="pUp">--</b></div>
+          <div><span class="tiny muted">Bağlantı</span><b id="pType">--</b></div>
+        </div>
+        <button class="btn-primary" id="btnPing">Bağlantı Testini Başlat</button>
+        <p id="pingStatus" class="small muted"></p>
+        <p class="tiny muted">Bu test tarayıcıdan HTTP sunucularına ölçülür. PUBG oyun sunucusunun oyun içi pingi değildir; yalnızca hattının genel durumunu gösterir.</p>
+      </div>
+      <div class="card"><b>Test geçmişi</b><canvas id="pingChart" width="640" height="220"></canvas><div id="pingHist" class="list compact"></div></div>
+      <div class="card" id="pingTips"></div>
+    </section>
+
+    <!-- DEVICE CENTER -->
+    <section class="view" data-view="device">
+      <h2 class="view-title">Device Center</h2>
+      <div class="card">
+        <b>Otomatik algılanan</b>
+        <div id="autoInfo" class="kv"></div>
+      </div>
+      <div class="card">
+        <b>Cihaz modelini seç</b>
+        <div class="brands" id="brandList"></div>
+        <input id="devSearch" class="inp" placeholder="Model ara (örn. 15 Pro, Redmi Note)">
+        <div id="devSuggest" class="small accent"></div>
+        <div id="devList" class="list"></div>
+        <details class="custom-dev"><summary>Listede yok mu? Özel cihaz tanımla</summary>
+          <label class="lbl">Model adı</label><input id="cName" class="inp" placeholder="Örn. Tecno Pova 6">
+          <label class="lbl">Ekran yenileme hızı</label><select id="cHz" class="inp"><option>60</option><option>90</option><option selected>120</option><option>144</option><option>165</option></select>
+          <label class="lbl">RAM (GB)</label><select id="cRam" class="inp"><option>3</option><option>4</option><option selected>6</option><option>8</option><option>12</option><option>16</option></select>
+          <label class="lbl">İşlemci sınıfı</label><select id="cTier" class="inp"><option value="1">Giriş (Helio G serisi, SD 6xx)</option><option value="2">Orta-alt (SD 7xx, Dimensity 6xxx)</option><option value="3" selected>Orta-üst (SD 7 Gen, Dimensity 7xxx-8xxx)</option><option value="4">Üst (SD 8 Gen 1-2, Dimensity 9xxx)</option><option value="5">Amiral (SD 8 Gen 3 / 8 Elite)</option></select>
+          <label class="lbl">PUBG'de gördüğün en yüksek FPS</label><select id="cGame" class="inp"><option>30</option><option>40</option><option selected>60</option><option>90</option><option>120</option></select>
+          <button class="btn-outline" id="cSave">Özel cihazı kaydet</button>
+        </details>
+      </div>
+
+      <div class="card">
+        <b>PUBG sürümü ve bölge</b>
+        <div class="seg wrap" id="verList"></div>
+        <p id="verInfo" class="small muted"></p>
+      </div>
+
+      <div class="card" id="thermalCard">
+        <b>Termal Optimizasyon</b>
+        <p class="tiny muted">Tarayıcılar cihaz sıcaklığını vermez. Bu yüzden derece gösterilmez; değerlendirme senin bildirimine, şarj durumuna ve seans süresine dayanır.</p>
+        <label class="lbl">Şu an telefon nasıl hissettiriyor?</label>
+        <div class="seg" id="heatFeel"></div>
+        <div class="session">
+          <div><span class="tiny muted">Seans süresi</span><b id="sesTime">00:00</b></div>
+          <button class="btn-outline sm" id="sesBtn">Seansı Başlat</button>
+        </div>
+        <ul id="thermalTips" class="tips"></ul>
+      </div>
+
+      <div class="card">
+        <b>Performans Test Merkezi</b>
+        <p class="small muted">Oyundan önce ve sonra test yap. Bağlantı testi, cihaz ve pil durumu ölçülür; oyunda gördüğün ortalama FPS'i (ör. sezgisel ya da kayıt aracından) sen girersin.</p>
+        <div class="seg" id="testPhase"></div>
+        <label class="lbl">Oyun içi ortalama FPS (isteğe bağlı)</label>
+        <input id="testFps" class="inp" type="number" inputmode="numeric" min="1" max="240" placeholder="Örn. 88">
+        <label class="lbl">Not</label>
+        <input id="testNote" class="inp" maxlength="80" placeholder="Örn. Erangel, 3 maç">
+        <button class="btn-primary" id="btnTest">Testi Çalıştır ve Kaydet</button>
+        <p id="testStatus" class="small muted"></p>
+        <div id="testHist" class="list"></div>
+      </div>
+    </section>
+
+    <!-- AI ASSISTANT -->
+    <section class="view" data-view="ai">
+      <h2 class="view-title">AI Assistant</h2>
+      <p class="tiny muted">Cihazında çalışan kural tabanlı yardımcıdır; internete veri göndermez. Kayıtlı cihazını, profilini ve test sonuçlarını kullanarak cevap verir.</p>
+      <div class="chat card" id="chatLog"></div>
+      <div class="quick" id="chatQuick"></div>
+      <form class="chat-in" id="chatForm"><input id="chatInput" class="inp" placeholder="Sor: 90 FPS neden takılıyor?" autocomplete="off"><button class="btn-primary sm">Gönder</button></form>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="view" data-view="profile">
+      <h2 class="view-title">Profil</h2>
+      <div class="card">
+        <label class="lbl">Oyuncu adı</label>
+        <input id="pName" class="inp" maxlength="24" placeholder="Oyun içi adın">
+        <div class="kv" id="profileKv"></div>
+      </div>
+      <div class="card">
+        <b>Veri</b>
+        <p class="small muted">Tüm veriler yalnızca bu tarayıcıda saklanır.</p>
+        <div class="row2">
+          <button class="btn-outline" id="btnExport">Raporu İndir (JSON)</button>
+          <button class="btn-outline danger" id="btnReset">Verileri Sıfırla</button>
+        </div>
+      </div>
+      <div class="card">
+        <b>Ana ekrana ekle</b>
+        <p class="small muted" id="installHint">iPhone: Safari › Paylaş › Ana Ekrana Ekle. Android: Chrome menüsü › Uygulamayı yükle.</p>
+        <button class="btn-outline" id="btnInstall" hidden>Uygulamayı Yükle</button>
+      </div>
+      <div class="card"><b>Veritabanı</b><p class="small muted" id="dbInfo"></p></div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button data-go="dashboard" class="active"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3zm10 8h8V11h-8zM3 21h8v-6H3zm10-18v6h8V3z"/></svg><span>Dashboard</span></button>
+    <button data-go="gfx"><svg viewBox="0 0 24 24"><path d="M3 17v2h6v-2zm0-12v2h10V5zm10 16v-2h8v-2h-8v-2h-2v6zM7 9v2H3v2h4v2h2V9zm14 4v-2H11v2zm-6-4h2V7h4V5h-4V3h-2z"/></svg><span>GFX Tool</span></button>
+    <button data-go="fps"><svg viewBox="0 0 24 24"><path d="M12 4a10 10 0 0 0-10 10h2a8 8 0 0 1 16 0h2A10 10 0 0 0 12 4zm4.2 4.4-5 4.6a1.6 1.6 0 1 0 2.2 2.2l4.2-5.4z"/></svg><span>FPS Engine</span></button>
+    <button data-go="ping"><svg viewBox="0 0 24 24"><path d="M12 21 1 9a15.6 15.6 0 0 1 22 0zm0-3.2L19.9 9a12.4 12.4 0 0 0-15.8 0z"/></svg><span>Ping</span></button>
+    <button data-go="device"><svg viewBox="0 0 24 24"><path d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10z"/></svg><span>Device</span></button>
+    <button data-go="ai"><svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 1 2 2c0 .7-.4 1.4-1 1.7V7h5a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h5V5.7A2 2 0 0 1 12 2zM8.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm7 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg><span>AI</span></button>
+    <button data-go="profile"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg><span>Profil</span></button>
+  </nav>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal" hidden><div class="sheet"><button class="x" id="modalX" aria-label="Kapat">×</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
