@@ -243,7 +243,7 @@ function renderGfx() {
     ['aa', 'Anti-aliasing', 'Oyun içi: Kenar yumuşatma', [['false', 'Kapalı'], ['true', 'Açık']], true],
     ['shadow', 'Gölge', draft.quality === 'Smooth' ? 'Smooth kalitesinde oyun gölgeyi kapatır' : 'Oyun içi: Gölgeler', [['false', 'Kapalı'], ['true', 'Açık']], draft.quality !== 'Smooth'],
     ['autoAdjust', 'Otomatik grafik ayarı', 'Kapalı tutmak sabit FPS sağlar', [['false', 'Kapalı'], ['true', 'Açık']], true],
-    ['brightness', 'Ekran parlaklığı', 'Oyun içi parlaklık', ['%40', '%50', '%55', '%60', '%70'], true],
+    ['brightness', 'Ekran parlaklığı', 'Oyun içi parlaklık', ['%40', '%50', '%50-60', '%55', '%60', '%70'], true],
     ['priority', 'Performans önceliği', 'DROP BOOST önerilerini etkiler', [['fps', 'FPS'], ['balanced', 'Denge'], ['thermal', 'Isı']], true],
     ['render', 'Render kalitesi', 'PUBG menüsünde ayrı ayar yok; dosya düzenleme gerekir', ['Oyun varsayılanı'], false],
     ['resolution', 'Çözünürlük profili', 'PUBG menüsünde ayrı ayar yok; dosya düzenleme gerekir', ['Oyun varsayılanı'], false],
@@ -584,6 +584,11 @@ function applyFlow() {
 }
 
 /* ---------------- PUBG BAĞLANTISI ---------------- */
+const SHORTCUT_NAME = 'PUBG AC';
+function runShortcut() {
+  // Apple'ın belgelediği Kestirmeler URL şeması: shortcuts://run-shortcut?name=...
+  window.location.href = 'shortcuts://run-shortcut?name=' + encodeURIComponent(S.shortcutName || SHORTCUT_NAME);
+}
 function launchPubg() {
   const v = version(); const a = activeProfile();
   S.last = Object.assign(S.last || {}, { launchAt: Date.now(), profile: a }); save();
@@ -596,17 +601,35 @@ function launchPubg() {
     setTimeout(() => {
       if (hidden || document.hidden) return;
       openModal(`<h3>PUBG açılamadı</h3><p class="small muted">Tarayıcın uygulama geçişine izin vermemiş olabilir ya da ${esc(v.name)} yüklü değil.</p>
-        <a class="btn-primary" style="text-align:center;text-decoration:none" href="${play}" target="_blank" rel="noopener">Google Play'de aç</a>
-        <p class="small muted" style="margin-top:12px">Oyun yüklüyse ana ekrandan açabilirsin; profilin kaydedildi (${a ? esc(a.name) : ''}).</p>`);
+        <a class="btn-primary" style="text-align:center;text-decoration:none" href="${play}" target="_blank" rel="noopener">Google Play'de aç</a>`);
     }, 1800);
     return;
   }
+  if (isIOS && S.shortcutReady) { runShortcut(); return; }
+  if (isIOS) { shortcutSetup(); return; }
   const store = v.ios && v.ios.appStore;
-  openModal(`<h3>PUBG MOBILE'a geçiş</h3>
-    ${isIOS ? `<p class="small muted">iPhone'da PUBG Mobile'ı doğrudan açan, resmî olarak belgelenmiş bir bağlantı bulunmuyor. Bu yüzden App Store sayfasını açıyoruz: oyun yüklüyse orada <b>AÇ</b> düğmesine dokunman yeterli. Yüklü değilse aynı yerden indirebilirsin.</p>` : `<p class="small muted">Bu cihaz telefon gibi görünmüyor. Mağaza sayfaları:</p>`}
-    ${store ? `<a class="btn-primary" style="text-align:center;text-decoration:none" href="${store}" target="_blank" rel="noopener">App Store'da ${esc(v.name)}</a>` : `<div class="warnbox">${esc(v.name)} için doğrulanmış App Store bağlantısı yok. App Store'da “${esc(v.ios.search)}” araması yap.</div>`}
-    ${!isIOS ? `<a class="btn-outline" style="text-align:center;text-decoration:none" href="${play}" target="_blank" rel="noopener">Google Play'de ${esc(v.name)}</a>` : ''}
-    <p class="small muted" style="margin-top:12px">Kısayol: oyunu ana ekrandan açıp DROP BOOST'a geri dönerek rehberi takip edebilirsin. Profilin kaydedildi${a ? ': <b>' + esc(a.name) + ' · ' + a.quality + ' · ' + a.fps + ' FPS</b>' : ''}.</p>`);
+  openModal(`<h3>PUBG MOBILE'a geçiş</h3><p class="small muted">Bu cihaz telefon gibi görünmüyor. Mağaza sayfaları:</p>
+    ${store ? `<a class="btn-primary" style="text-align:center;text-decoration:none" href="${store}" target="_blank" rel="noopener">App Store'da ${esc(v.name)}</a>` : ''}
+    <a class="btn-outline" style="text-align:center;text-decoration:none" href="${play}" target="_blank" rel="noopener">Google Play'de ${esc(v.name)}</a>`);
+}
+function shortcutSetup() {
+  const v = version(); const store = v.ios && v.ios.appStore;
+  openModal(`<p class="eyebrow">TEK SEFERLİK KURULUM · 1 DAKİKA</p><h3>PUBG'yi tek dokunuşla aç</h3>
+   <p class="small muted">iPhone'da web uygulamaları başka bir oyunu doğrudan açamaz ve PUBG'nin resmî bir açılış bağlantısı yok. Ama Apple'ın <b>Kestirmeler</b> uygulaması bunu yapabiliyor. Bir kez kestirme oluşturursan bu düğme PUBG'yi her seferinde doğrudan açar.</p>
+   <ol class="tips" style="font-size:14px">
+    <li><b>Kestirmeler</b> uygulamasını aç (aşağıdaki düğme açar).</li>
+    <li>Sağ üstteki <b>+</b> › <b>Eylem Ekle</b> › arama kutusuna <b>Uygulamayı Aç</b> yaz ve seç.</li>
+    <li>Mavi <b>Uygulama</b> yazısına dokun › listeden <b>PUBG MOBILE</b>'ı seç.</li>
+    <li>Üstteki kestirme adını tam olarak <b style="color:var(--neon)">${SHORTCUT_NAME}</b> yap (büyük harf, boşluklu, Türkçe karakter yok).</li>
+    <li><b>Bitti</b>'ye bas, DROP BOOST'a geri dön ve aşağıdan <b>Kurdum, dene</b>'ye dokun.</li>
+   </ol>
+   <label class="lbl">Kestirmenin adı (farklı ad verdiysen düzelt)</label>
+   <input id="scName" class="inp" value="${esc(S.shortcutName || SHORTCUT_NAME)}">
+   <a class="btn-outline" style="text-align:center;text-decoration:none" href="shortcuts://create-shortcut">Kestirmeler'i aç</a>
+   <button class="btn-primary" id="scTest">KURDUM, DENE</button>
+   <p class="tiny muted" style="margin-top:10px">iPhone ilk seferde “Kestirmeler'de açılsın mı?” diye sorabilir; “Aç”a dokun. Kestirme bulunamazsa Kestirmeler uygulaması hata gösterir, adı kontrol et.</p>
+   ${store ? `<a class="small" style="display:block;margin-top:10px;color:var(--blue)" href="${store}" target="_blank" rel="noopener">PUBG yüklü değil mi? App Store'da ${esc(v.name)}</a>` : ''}`);
+  $('scTest').onclick = () => { S.shortcutName = ($('scName').value || SHORTCUT_NAME).trim(); S.shortcutReady = true; save(); closeModal(); renderProfile(); runShortcut(); };
 }
 
 /* ---------------- AI ASİSTAN (kural tabanlı) ---------------- */
@@ -618,7 +641,7 @@ function aiAnswer(q) {
     if (!d) return need;
     return `${d.model} için oyun menüsü sınırı ${g} FPS, uzun maçta stabil hedef ${st} FPS.\n\nTakılma için:\n• Kare hızını ${st} FPS'e (${FPS_NAMES[st]}) al, grafiği Smooth yap.\n• Otomatik grafik ayarını kapat.\n• ${isIOS ? 'Düşük Güç Modu\'nu kapat; açıkken FPS kilitlenir.' : 'Oyun modunu Performans\'a al.'}\n• Şarjda oynamayı bırak, kılıfı çıkar.\n• Isınma bildirdiysen LOW HEAT profiline geç.`;
   }
-  if (/ısın|sıcak|termal|yan/.test(t)) return `Sıcaklık sensörünü tarayıcı okuyamaz, bu yüzden derece veremem. Önerilerim:\n• Şarjdan çıkar, kılıfı çıkar.\n• Parlaklığı %40-50'ye sabitle.\n• ${d ? `FPS'i ${Math.min(st || 60, 60)} civarında tut (LOW HEAT).` : 'LOW HEAT profilini kullan.'}\n• 45 dakikada bir 5-10 dakika mola ver. Device Center'daki seans sayacı hatırlatır.`;
+  if (/ısın|sıcak|termal|yanıyor/.test(t)) return `Sıcaklık sensörünü tarayıcı okuyamaz, bu yüzden derece veremem. Önerilerim:\n• Şarjdan çıkar, kılıfı çıkar.\n• Parlaklığı %40-50'ye sabitle.\n• ${d ? `FPS'i ${Math.min(st || 60, 60)} civarında tut (LOW HEAT).` : 'LOW HEAT profilini kullan.'}\n• 45 dakikada bir 5-10 dakika mola ver. Device Center'daki seans sayacı hatırlatır.`;
   if (/ping|gecikme|internet|bağlantı|wifi|wi-fi|kopma/.test(t)) return l ? `Son ölçüm: ${l.ping} ms HTTP gecikmesi, jitter ${l.jitter} ms, kayıp %${l.loss}, kararlılık ${l.stab}/100. (Oyun sunucusu pingi değildir.)\n\n• ${pingTips(l).slice(0, 3).join('\n• ')}` : 'Henüz bağlantı testi yapmadın. Ping Optimizer sekmesinden testi başlat; sonuca göre öneri vereyim.';
   if (/grafik|hdr|smooth|ayar|kalite|gölge|anti/.test(t)) return a ? `Aktif profilin ${a.name}:\n• Grafik: ${a.quality}\n• Kare hızı: ${FPS_NAMES[a.fps]} (${a.fps} FPS)\n• Stil: ${a.style}\n• Anti-aliasing: ${a.aa ? 'Açık' : 'Kapalı'} · Gölge: ${a.shadow ? 'Açık' : 'Kapalı'}\n\nBu cihazda en yüksek grafik kalitesi genelde ${maxQuality()}. Yüksek FPS istiyorsan Smooth şart.` : need;
   if (/pil|şarj|batarya/.test(t)) return `${battery ? `Pil %${battery.level}, ${battery.charging ? 'şarj oluyor' : 'şarjda değil'}.` : 'iPhone pil bilgisini tarayıcıya vermez.'}\nŞarjda oynamak ısıyı artırır ve FPS düşmesine yol açar. %20 altında iPhone'da Düşük Güç Modu otomatik önerilir; açarsan FPS sınırlanır.`;
@@ -641,7 +664,7 @@ function ask(q) { addMsg(q, 'me'); setTimeout(() => addMsg(aiAnswer(q), 'bot'), 
 function renderProfile() {
   $('pName').value = S.name || '';
   const d = device(), a = activeProfile();
-  const rows = [['Cihaz', d ? d.model : '—'], ['PUBG sürümü', version().name], ['Aktif profil', a ? `${a.name} (${a.quality} · ${a.fps})` : '—'], ['Kayıtlı profiller', S.saved.length], ['Bağlantı testleri', S.ping.length], ['Performans testleri', S.tests.length], ['Son optimizasyon', S.last && S.last.at ? fmtDate(S.last.at) : '—']];
+  const rows = [['Cihaz', d ? d.model : '—'], ['PUBG sürümü', version().name], ['Aktif profil', a ? `${a.name} (${a.quality} · ${a.fps})` : '—'], ['Kayıtlı profiller', S.saved.length], ['Bağlantı testleri', S.ping.length], ['Performans testleri', S.tests.length], ['Son optimizasyon', S.last && S.last.at ? fmtDate(S.last.at) : '—'], ['PUBG kestirmesi', isIOS ? (S.shortcutReady ? 'Kurulu: ' + (S.shortcutName || SHORTCUT_NAME) : 'Kurulmadı') : 'Gerekmez']];
   $('profileKv').innerHTML = rows.map(([k, v]) => `<span>${k}</span><b>${esc(v)}</b>`).join('');
   const sd = staleDays();
   $('dbInfo').innerHTML = `${DB.devices.length} cihaz · ${VER.versions.length} PUBG sürümü · son güncelleme ${esc(DB.updated || '?')}${sd != null && sd > (VER.staleAfterDays || 120) ? ' · <span style="color:var(--warn)">güncel olmayabilir</span>' : ''}.<br>FPS değerleri topluluk verisidir; oyunda farklı görürsen FPS Engine'den düzelt.`;
@@ -683,6 +706,7 @@ function bind() {
   $('btnTest').onclick = runTest;
   $('pName').oninput = e => { S.name = e.target.value.trim(); save(); };
   $('btnExport').onclick = exportReport;
+  $('btnShortcut').onclick = shortcutSetup;
   $('btnReset').onclick = () => { if (confirm('Tüm DROP BOOST verileri silinsin mi?')) { try { localStorage.removeItem(KEY); } catch (e) { } S = load(); draft = null; renderAll(); toast('Veriler sıfırlandı'); } };
   let deferred = null;
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; $('btnInstall').hidden = false; });
@@ -707,12 +731,14 @@ async function boot() {
   if (!S.hz) { const m = await measureHz(700); S.hz = { ...m, at: Date.now() }; }
   set(80, 'Profil hazırlanıyor…'); bind(); initChat(); renderAll(); save();
   set(100, device() ? `${device().model} · ${(activeProfile() || {}).fps || '--'} FPS profili hazır` : 'Hazır');
-  const wait = Math.max(0, 2700 - (performance.now() - t0));
+  const wait = Math.max(0, (S.seenSplash ? 1500 : 2700) - (performance.now() - t0)); S.seenSplash = true; save();
   for (let i = 0; i < wait && !skipped; i += 100) await sleep(100);
   finish();
 }
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(() => { }));
+  window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').then(r => r.update()).catch(() => { }));
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && !$('app').hidden) { reloaded = true; toast('Yeni sürüm yüklendi'); setTimeout(() => location.reload(), 900); } });
 }
 boot();

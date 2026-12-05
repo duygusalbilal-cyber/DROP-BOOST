@@ -1,6 +1,6 @@
 /* DROP BOOST service worker — uygulama kabuğunu çevrimdışı için önbelleğe alır */
-const CACHE = 'dropboost-v1';
-const SHELL = ['./', './index.html', './style.css', './script.js', './manifest.json',
+const CACHE = 'dropboost-v2';
+const SHELL = ['./', './index.html', './style.css?v=2', './script.js?v=2', './manifest.json',
   './icons/icon.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './assets/logo.jpg',
   './data/devices.json', './data/versions.json', './profiles/presets.json'];
 
@@ -13,11 +13,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return; // ölçüm istekleri her zaman ağdan
-  if (url.search.includes('r=')) return;                                    // önbelleği atlayan test istekleri
-  const isData = url.pathname.endsWith('.json');
-  if (isData) { // veri: önce ağ, sonra önbellek (yeni cihazlar hemen gelsin)
-    e.respondWith(fetch(e.request).then(r => { const cp = r.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request)));
-    return;
-  }
-  e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request).then(r => { const cp = r.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); return r; })));
+  if (/[?&]r=/.test(url.search)) return;                                    // önbelleği atlayan test istekleri
+  // Önce ağ: güncellemeler hemen gelsin. Çevrimdışıysa önbellek.
+  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); } return r; })
+    .catch(() => caches.match(e.request).then(hit => hit || caches.match('./index.html'))));
 });
