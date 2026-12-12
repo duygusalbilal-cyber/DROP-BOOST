@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "note": "pubg alanları oyunun Kare Hızı menüsünde görülen en yüksek seçenektir (topluluk verisi). Sürüm güncellemeleri ve cihaz sunucu listeleri değiştikçe farklı olabilir; kullanıcı kendi doğruladığı değeri FPS Engine ekranından girebilir. Yeni cihaz eklemek için aynı alanlarla bu diziye yeni bir nesne ekleyin.",
  "devices": [
   {
@@ -676,6 +676,63 @@
    }
   },
   {
+   "id": "samsung-galaxy-s26-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S26 Ultra",
+   "soc": "Snapdragon 8 Elite Gen 5 for Galaxy",
+   "gpu": "—",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s26---s26-plus",
+   "brand": "Samsung",
+   "model": "Galaxy S26 / S26+",
+   "soc": "Exynos 2600 / Snapdragon 8 Elite Gen 5",
+   "gpu": "—",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "samsung-galaxy-s25---s25-plus",
+   "brand": "Samsung",
+   "model": "Galaxy S25 / S25+",
+   "soc": "Snapdragon 8 Elite for Galaxy",
+   "gpu": "—",
+   "ram": 12,
+   "hz": 120,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
    "id": "samsung-galaxy-s25-ultra",
    "brand": "Samsung",
    "model": "Galaxy S25 Ultra",
@@ -1151,6 +1208,25 @@
    "verified": false
   },
   {
+   "id": "oneplus-oneplus-15",
+   "brand": "OnePlus",
+   "model": "OnePlus 15",
+   "soc": "Snapdragon 8 Elite Gen 5",
+   "gpu": "—",
+   "ram": 12,
+   "hz": 165,
+   "tier": 5,
+   "pubg": {
+    "global": 120,
+    "kr": 120,
+    "bgmi": 120,
+    "vn": 120,
+    "tw": 120
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
    "id": "oneplus-oneplus-13",
    "brand": "OnePlus",
    "model": "OnePlus 13",
@@ -1450,6 +1526,44 @@
     "bgmi": 40,
     "vn": 40,
     "tw": 40
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-google-pixel-10-pro---pro-xl",
+   "brand": "Diğer",
+   "model": "Google Pixel 10 Pro / Pro XL",
+   "soc": "Tensor G5",
+   "gpu": "—",
+   "ram": 16,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
+   },
+   "fpsSource": "topluluk",
+   "verified": false
+  },
+  {
+   "id": "diğer-google-pixel-10",
+   "brand": "Diğer",
+   "model": "Google Pixel 10",
+   "soc": "Tensor G5",
+   "gpu": "—",
+   "ram": 12,
+   "hz": 120,
+   "tier": 4,
+   "pubg": {
+    "global": 90,
+    "kr": 90,
+    "bgmi": 90,
+    "vn": 90,
+    "tw": 90
    },
    "fpsSource": "topluluk",
    "verified": false

@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -39,6 +39,7 @@
   <header class="topbar">
     <img src="icons/icon.png" alt="" class="tb-logo">
     <div class="tb-name"><b>DROP</b> BOOST</div>
+    <button class="chip ghost" id="tbLang" title="Dil / Language">EN</button>
     <button class="chip" id="tbVersion" title="PUBG sürümü">GLOBAL</button>
   </header>
 
@@ -124,11 +125,24 @@
         <button class="btn-outline" id="btnMeasureHz">Ölçümü Başlat</button>
         <p id="hzResult" class="small"></p>
       </div>
+      <div class="card glow">
+        <b>Gerçek Performans Testi</b>
+        <p class="small muted">Cihazını 3 kademeli grafik yükü ve işlemci testiyle yaklaşık 15 saniye zorlar; ortalama FPS, en kötü %1 kare hızı ve bir performans puanı çıkarır. Oyundan önce ve sonra yaparak ısınmanın etkisini görebilirsin.</p>
+        <button class="btn-primary" id="btnBench">Testi Başlat</button>
+        <div id="benchHist" class="list compact"></div>
+      </div>
       <div class="card">
         <b>Oyunda gördüğün maksimum FPS</b>
         <p class="small muted">PUBG'de Ayarlar › Grafik › Kare Hızı menüsündeki en yüksek seçenek veritabanımızdan farklıysa buraya gir. Bundan sonra hesaplar senin doğruladığın değere göre yapılır.</p>
         <div class="seg wrap" id="fpsOverride"></div>
       </div>
+    </section>
+
+    <!-- HASSASİYET -->
+    <section class="view" data-view="sens">
+      <h2 class="view-title">Hassasiyet Merkezi</h2>
+      <p class="muted small">Kamera, ADS ve jiroskop hassasiyetini cihazına, FPS'ine ve oyun tarzına göre hesapla; ince ayar yap, kaydet ve arkadaşınla paylaş.</p>
+      <div id="sensBox"></div>
     </section>
 
     <!-- PING -->
@@ -245,6 +259,7 @@
   <nav class="tabbar" id="tabbar">
     <button data-go="dashboard" class="active"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3zm10 8h8V11h-8zM3 21h8v-6H3zm10-18v6h8V3z"/></svg><span>Dashboard</span></button>
     <button data-go="gfx"><svg viewBox="0 0 24 24"><path d="M3 17v2h6v-2zm0-12v2h10V5zm10 16v-2h8v-2h-8v-2h-2v6zM7 9v2H3v2h4v2h2V9zm14 4v-2H11v2zm-6-4h2V7h4V5h-4V3h-2z"/></svg><span>GFX Tool</span></button>
+    <button data-go="sens"><svg viewBox="0 0 24 24"><path d="M12 2a1 1 0 0 1 1 1v2.06A7 7 0 0 1 18.94 11H21a1 1 0 1 1 0 2h-2.06A7 7 0 0 1 13 18.94V21a1 1 0 1 1-2 0v-2.06A7 7 0 0 1 5.06 13H3a1 1 0 1 1 0-2h2.06A7 7 0 0 1 11 5.06V3a1 1 0 0 1 1-1zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span>Hassasiyet</span></button>
     <button data-go="fps"><svg viewBox="0 0 24 24"><path d="M12 4a10 10 0 0 0-10 10h2a8 8 0 0 1 16 0h2A10 10 0 0 0 12 4zm4.2 4.4-5 4.6a1.6 1.6 0 1 0 2.2 2.2l4.2-5.4z"/></svg><span>FPS Engine</span></button>
     <button data-go="ping"><svg viewBox="0 0 24 24"><path d="M12 21 1 9a15.6 15.6 0 0 1 22 0zm0-3.2L19.9 9a12.4 12.4 0 0 0-15.8 0z"/></svg><span>Ping</span></button>
     <button data-go="device"><svg viewBox="0 0 24 24"><path d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10z"/></svg><span>Device</span></button>
@@ -257,6 +272,10 @@
 <div class="modal" id="modal" hidden><div class="sheet"><button class="x" id="modalX" aria-label="Kapat">×</button><div id="modalBody"></div></div></div>
 <div class="toast" id="toast"></div>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
+<script src="pro.js?v=3"></script>
+<script src="lang/en.js?v=3"></script>
+<script src="i18n.js?v=3"></script>
+<script src="lang/ai-en.js?v=3"></script>
 </body>
 </html>

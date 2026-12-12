@@ -176,6 +176,7 @@ function go(view) {
   window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   if (view === 'fps') renderFps();
   if (view === 'ping') drawPingChart();
+  if (view === 'sens') renderSens();
 }
 
 /* ---------------- DASHBOARD ---------------- */
@@ -435,7 +436,7 @@ function renderDevice() {
   renderThermal(); renderTests();
 }
 function pickDevice(id) {
-  S.deviceId = id; if (S.active && S.active.source === 'preset') S.active = null; draft = null; save(); renderAll();
+  S.deviceId = id; if (S.active && S.active.source === 'preset') S.active = null; draft = null; sensDraft = null; save(); renderAll();
   toast((device() || {}).model + ' seçildi');
 }
 function staleDays() { const u = DB.updated || VER.updated; return u ? Math.floor((Date.now() - new Date(u).getTime()) / 864e5) : null; }
@@ -676,7 +677,7 @@ function exportReport() {
 }
 
 /* ---------------- genel ---------------- */
-function renderAll() { renderDash(); renderGfx(); renderFps(); renderPing(); renderAuto(); renderDevice(); renderProfile(); }
+function renderAll() { renderDash(); renderGfx(); renderFps(); renderPing(); renderAuto(); renderDevice(); renderProfile(); renderSens(); renderBenchHist(); }
 
 function bind() {
   document.querySelectorAll('#tabbar button').forEach(b => b.onclick = () => go(b.dataset.go));
@@ -704,6 +705,7 @@ function bind() {
   };
   $('sesBtn').onclick = toggleSession;
   $('btnTest').onclick = runTest;
+  $('btnBench').onclick = runBench;
   $('pName').oninput = e => { S.name = e.target.value.trim(); save(); };
   $('btnExport').onclick = exportReport;
   $('btnShortcut').onclick = shortcutSetup;

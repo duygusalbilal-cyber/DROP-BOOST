@@ -1,6 +1,6 @@
 /* DROP BOOST service worker — uygulama kabuğunu çevrimdışı için önbelleğe alır */
-const CACHE = 'dropboost-v2';
-const SHELL = ['./', './index.html', './style.css?v=2', './script.js?v=2', './manifest.json',
+const CACHE = 'dropboost-v3';
+const SHELL = ['./', './index.html', './style.css?v=3', './script.js?v=3', './pro.js?v=3', './lang/en.js?v=3', './i18n.js?v=3', './lang/ai-en.js?v=3', './manifest.json',
   './icons/icon.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './assets/logo.jpg',
   './data/devices.json', './data/versions.json', './profiles/presets.json'];
 

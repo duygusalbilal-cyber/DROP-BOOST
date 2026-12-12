@@ -13,10 +13,13 @@ DROP BOOST is a mobile-first PWA that profiles your phone and builds a matching 
 | Apply settings | Saves the profile, then shows an in-game checklist, "Ayarlarımı tamamladım" (I'm done with my settings) and "PUBG MOBILE'I BAŞLAT" (Launch PUBG Mobile) |
 | GFX Tool | Custom profiles. Settings the device or game doesn't support stay locked, with the reason shown |
 | FPS Engine | Theoretical max, game-supported max and recommended stable FPS, plus a refresh-rate measurement and a way to enter the FPS you actually saw in the game |
+| Real Performance Test | ~15 s, 3-step WebGL load + CPU test: average FPS, worst 1% FPS and a 0–100 score with history. It measures the browser, not PUBG's in-game FPS |
+| Sensitivity Center | Camera, ADS and gyroscope values for no-scope, red dot, 2x–8x, calculated from screen size, FPS profile, finger layout, gyro use and aim feel; ±5 fine-tuning, saved profiles, in-game entry guide, DROP BOOST share code (not a PUBG in-game code) |
 | Ping Optimizer | HTTP latency, jitter, packet loss, download and upload speed, stability score, history chart |
-| Device Center | Auto-detected info, an 80-model database, custom devices, version and region, thermal advice, session timer, test center |
+| Device Center | Auto-detected info, an 86-model database (incl. Galaxy S26 series, OnePlus 15, Pixel 10), custom devices, version and region, thermal advice, session timer, test center |
 | AI Assistant | Rule-based helper that runs on your device and sends no data |
 | Profile | Player name, JSON report export, data reset, PWA install |
+| Language | Türkçe / English switch in the top bar (auto-picked from the browser language) |
 
 ## What it does not do
 - It is a web app, so it **cannot** reach PUBG Mobile's files, change the game's graphics settings directly or unlock FPS limits.
@@ -31,6 +34,10 @@ DROP BOOST is a mobile-first PWA that profiles your phone and builds a matching 
 index.html          main page + animated launch screen
 style.css           black / neon green / electric blue theme
 script.js           all modules
+pro.js              Sensitivity Center + Real Performance Test
+i18n.js             language layer (Türkçe ↔ English)
+lang/en.js          English dictionary
+lang/ai-en.js       English answers for the AI assistant
 manifest.json       PWA
 service-worker.js   offline app shell
 icon.png            192×192 icon
